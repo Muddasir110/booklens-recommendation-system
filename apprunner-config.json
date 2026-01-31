@@ -1,0 +1,22 @@
+{
+  "AuthenticationConfiguration": {
+    "ConnectionArn": "arn:aws:codestar-connections:us-east-1:376861031982:connection/99b6dbe5-3bc7-4f6d-951f-6ebe9c80f8de"
+  },
+  "AutoDeploymentsEnabled": true,
+  "CodeRepository": {
+    "RepositoryUrl": "https://github.com/Muddasir110/booklens-recommendation-system",
+    "SourceCodeVersion": {
+      "Type": "BRANCH",
+      "Value": "main"
+    },
+    "CodeConfiguration": {
+      "ConfigurationSource": "API",
+      "CodeConfigurationValues": {
+        "Runtime": "NODEJS_18",
+        "BuildCommand": "npm install && npm run build",
+        "StartCommand": "npm run preview -- --port 8080",
+        "Port": "8080"
+      }
+    }
+  }
+}
